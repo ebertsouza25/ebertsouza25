@@ -48,19 +48,19 @@ Sou estudante do 3º ano do curso técnico em Informática no IFSertãoPB, com c
 
 <table align="center">
   <tr>
-    <td align="center" width="120"><img src="assets/tech/python.svg" width="44" alt="Python"><br><sub>Python</sub></td>
-    <td align="center" width="120"><img src="assets/tech/java.svg" width="44" alt="Java"><br><sub>Java</sub></td>
-    <td align="center" width="120"><img src="assets/tech/javascript.svg" width="44" alt="JavaScript"><br><sub>JavaScript</sub></td>
+    <td align="center" width="120"><img src="assets/tech/python.svg" width="56" alt="Python"><br><sub>Python</sub></td>
+    <td align="center" width="120"><img src="assets/tech/java.svg" width="56" alt="Java"><br><sub>Java</sub></td>
+    <td align="center" width="120"><img src="assets/tech/javascript.svg" width="56" alt="JavaScript"><br><sub>JavaScript</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/tech/php.svg" width="44" alt="PHP"><br><sub>PHP</sub></td>
-    <td align="center"><img src="assets/tech/mysql.svg" width="44" alt="MySQL"><br><sub>MySQL</sub></td>
-    <td align="center"><img src="assets/tech/html.svg" width="44" alt="HTML"><br><sub>HTML</sub></td>
+    <td align="center"><img src="assets/tech/php.svg" width="56" alt="PHP"><br><sub>PHP</sub></td>
+    <td align="center"><img src="assets/tech/mysql.svg" width="56" alt="MySQL"><br><sub>MySQL</sub></td>
+    <td align="center"><img src="assets/tech/html.svg" width="56" alt="HTML"><br><sub>HTML</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/tech/css.svg" width="44" alt="CSS"><br><sub>CSS</sub></td>
-    <td align="center"><img src="assets/tech/android.svg" width="44" alt="Android Studio"><br><sub>Android Studio</sub></td>
-    <td align="center"><img src="assets/tech/brmodelo.svg" width="44" alt="BrModelo"><br><sub>BrModelo</sub></td>
+    <td align="center"><img src="assets/tech/css.svg" width="56" alt="CSS"><br><sub>CSS</sub></td>
+    <td align="center"><img src="assets/tech/android.svg" width="56" alt="Android Studio"><br><sub>Android Studio</sub></td>
+    <td align="center"><img src="assets/tech/brmodelo.svg" width="56" alt="BrModelo"><br><sub>BrModelo</sub></td>
   </tr>
 </table>
 
