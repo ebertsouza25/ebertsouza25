@@ -18,7 +18,7 @@ Sou estudante do 3º ano do curso técnico em Informática no IFSertãoPB, com c
 
 **Desenvolvimento web** — PHP, MySQL, HTML, CSS e JavaScript aplicados em projetos acadêmicos, como a plataforma GeneEnem.
 
-**Aplicativo Android** — participação no Serpenteando, do aplicativo em Java ao site oficial do projeto.
+**Aplicativo Android** — Desevolvi o Serpenteando feito em dupla, aplicativo em Java ao site oficial do projeto.
 
 **Base de informática** — lógica de programação, banco de dados, modelagem com BrModelo e versionamento com Git.
 
@@ -28,7 +28,7 @@ Sou estudante do 3º ano do curso técnico em Informática no IFSertãoPB, com c
 
 > **Serpenteando** · Aplicativo Android · TCC
 >
-> Durante meu TCC, participei do desenvolvimento do Serpenteando, um aplicativo Android criado em Java em parceria com meu colega Kaio. O projeto busca ampliar o conhecimento sobre as serpentes brasileiras e orientar sobre a prevenção de acidentes. Entre os recursos estão um modelo 3D interativo, quizzes, missões educativas e suporte a três idiomas.
+> Durante meu TCC, participei do desenvolvimento do Serpenteando, um aplicativo Android criado em Java e em dupla. O projeto busca ampliar o conhecimento sobre as serpentes brasileiras e orientar sobre a prevenção de acidentes. Entre os recursos estão um modelo 3D interativo, quizzes, missões educativas e suporte a três idiomas.
 >
 > `Java` · `Android Studio` · `Modelo 3D` · `3 idiomas`
 >
@@ -76,5 +76,5 @@ Sou estudante do 3º ano do curso técnico em Informática no IFSertãoPB, com c
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%">
-  <sub>EBERT SOUZA · 2026</sub>
+  <sub>EBERT SOUZA</sub>
 </p>
