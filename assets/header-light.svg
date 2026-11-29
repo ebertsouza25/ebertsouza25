@@ -4,8 +4,7 @@
     <path d="M0 60H1280M0 300H1280"/>
     <path d="M320 0V360M640 0V360M960 0V360"/>
   </g>
-  <rect x="72" y="96" width="6" height="132" fill="#8CCF3C"/>
-  <text x="104" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="5" fill="#65798A">PORTFÓLIO / 2026</text>
+  <rect x="72" y="120" width="6" height="108" fill="#8CCF3C"/>
   <text x="100" y="178" font-family="Inter,Helvetica Neue,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-2.5" fill="#111820">EBERT SOUZA</text>
   <text x="104" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" letter-spacing="4.2" fill="#1D2933">TÉCNICO EM INFORMÁTICA</text>
   <path d="M104 244H660" stroke="#C9D5DD" stroke-width="1.5"/>
