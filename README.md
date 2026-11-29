@@ -46,11 +46,11 @@ Sou estudante do 3º ano do curso técnico em Informática no IFSertãoPB, com c
 
 ## Tecnologias
 
-<table>
+<table align="center">
   <tr>
-    <td align="center" width="33%"><img src="assets/tech/python.svg" width="44" alt="Python"><br><sub>Python</sub></td>
-    <td align="center" width="33%"><img src="assets/tech/java.svg" width="44" alt="Java"><br><sub>Java</sub></td>
-    <td align="center" width="33%"><img src="assets/tech/javascript.svg" width="44" alt="JavaScript"><br><sub>JavaScript</sub></td>
+    <td align="center" width="120"><img src="assets/tech/python.svg" width="44" alt="Python"><br><sub>Python</sub></td>
+    <td align="center" width="120"><img src="assets/tech/java.svg" width="44" alt="Java"><br><sub>Java</sub></td>
+    <td align="center" width="120"><img src="assets/tech/javascript.svg" width="44" alt="JavaScript"><br><sub>JavaScript</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="assets/tech/php.svg" width="44" alt="PHP"><br><sub>PHP</sub></td>
@@ -68,18 +68,11 @@ Sou estudante do 3º ano do curso técnico em Informática no IFSertãoPB, com c
 
 ## Contato
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/ebertsouza25"><img src="assets/contact/github.svg" width="32" alt="GitHub"></a><br>
-      <sub><strong>GitHub</strong> — <a href="https://github.com/ebertsouza25">ebertsouza25</a></sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://www.linkedin.com/in/ebert-souza-b7925840a/"><img src="assets/contact/linkedin.svg" width="32" alt="LinkedIn"></a><br>
-      <sub><a href="https://www.linkedin.com/in/ebert-souza-b7925840a/"><strong>LinkedIn</strong> — Perfil profissional</a></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ebertsouza25"><img src="assets/contact/github.svg" width="32" alt="GitHub"></a>&nbsp;&nbsp;<a href="https://github.com/ebertsouza25"><strong>GitHub</strong> — ebertsouza25</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ebert-souza-b7925840a/"><img src="assets/contact/linkedin.svg" width="32" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/ebert-souza-b7925840a/"><strong>LinkedIn</strong> — Perfil profissional</a>
+</p>
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%">
