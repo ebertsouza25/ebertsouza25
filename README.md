@@ -20,7 +20,7 @@ Sou estudante do 3º ano do curso técnico em Informática no IFSertãoPB, com c
 
 **Aplicativo Android** — Desevolvi o Serpenteando feito em dupla, aplicativo em Java ao site oficial do projeto.
 
-**Base de informática** — lógica de programação, banco de dados, modelagem com BrModelo e versionamento com Git.
+**Base de informática** — lógica de programação, banco de dados, modelagem com BrModelo, desenvolvimento web.
 
 ---
 
