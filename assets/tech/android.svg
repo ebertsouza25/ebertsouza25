@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-label="Android Studio">
+  <rect x="0.5" y="0.5" width="71" height="71" rx="14" fill="#1D2933" stroke="#3A4C58"/>
+  <rect x="14" y="54" width="14" height="3" fill="#B6F36A"/>
+  <path d="M23 42a13 13 0 0 1 26 0z" fill="#F1F5F7"/>
+  <circle cx="31" cy="35" r="2" fill="#1D2933"/>
+  <circle cx="41" cy="35" r="2" fill="#1D2933"/>
+  <g stroke="#F1F5F7" stroke-width="2.6" stroke-linecap="round">
+    <path d="M26 24l4 5M46 24l-4 5"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Cabeçalho: Ebert Souza, Técnico em Informática">
+  <rect width="1280" height="360" fill="#F1F5F7"/>
+  <g stroke="#D9E2E8" stroke-width="1">
+    <path d="M0 60H1280M0 300H1280"/>
+    <path d="M320 0V360M640 0V360M960 0V360"/>
+  </g>
+  <rect x="72" y="96" width="6" height="132" fill="#8CCF3C"/>
+  <text x="104" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="5" fill="#65798A">PORTFÓLIO / 2026</text>
+  <text x="100" y="178" font-family="Inter,Helvetica Neue,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-2.5" fill="#111820">EBERT SOUZA</text>
+  <text x="104" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" letter-spacing="4.2" fill="#1D2933">TÉCNICO EM INFORMÁTICA</text>
+  <path d="M104 244H660" stroke="#C9D5DD" stroke-width="1.5"/>
+  <text x="104" y="276" font-family="Inter,Helvetica Neue,Arial,sans-serif" font-size="17" fill="#5A6E7C">3º ano do Curso Técnico em Informática — IFSertãoPB</text>
+  <g fill="none">
+    <circle cx="1012" cy="168" r="118" stroke="#C9D5DD" stroke-width="1.5"/>
+    <path d="M1012 50A118 118 0 0 1 1130 168" stroke="#8CCF3C" stroke-width="3"/>
+    <circle cx="1012" cy="168" r="4" fill="#8CCF3C" stroke="none"/>
+    <path d="M880 168H1144M1012 36V300" stroke="#C9D5DD" stroke-width="1"/>
+  </g>
+  <g fill="#D9E2E8">
+    <rect x="1064" y="222" width="8" height="34"/><rect x="1080" y="210" width="8" height="46"/>
+    <rect x="1096" y="196" width="8" height="60"/><rect x="1112" y="232" width="8" height="24"/>
+  </g>
+  <text x="1196" y="330" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="3" fill="#93A6B3">01</text>
+</svg>
